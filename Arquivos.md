@@ -125,3 +125,44 @@ Arquivos que serão utilizados para a importação dos dados
  - col M - cnpj
 
 ### dependentes
+ - col A - cpf_titular
+ - col B - cpf_dependentes
+ - col C - cpf_tutor
+ - col D - relacao
+ - col E - data_inicio_dependencia
+ - col F - data_fim_dependencia
+ - col G - dependente_irrf
+ - col H - dependente_previdenciario
+ - col I - observacao
+
+### dados_servidor
+ - col A - cpf
+ - col B - categoria
+ - col C - cpf_instituidor
+ - col D - matricula
+ - col E - data_admissao
+ - col F - lotacao_id
+ - col G - cargo_id
+ - col H - data_ingresso
+ - col I - classe
+ - col J - nivel
+ - col K - referencia
+ - col L - portaria_ingresso_numero
+ - col M - portaria_ingresso_data
+ - col N - exposto_agentes_nocivos
+ - col O - exposto_agentes_nocivos_data
+ - col P - efetivo_magesterio
+ - col Q - efetivo_magesterio_superior
+ - col R - abono_permanencia_data
+ - col S - desligamento_motivo
+ - col T - desligamento_data
+ - col U - portaria_desligamento_numero
+ - col V - portaria_desligamento_data
+
+### lotacoes
+ - col A - id
+ - col B - nome
+
+### cargos
+ - col A - id
+ - col B - nome
