@@ -1,0 +1,127 @@
+Arquivos que serão utilizados para a importação dos dados
+
+### Arquivos:
+ - dados_sociais.csv
+ - telefones.csv
+ - enderecos.csv
+ - emails.csv
+ - ctps.csv
+ - ctps_contratos.csv
+ - ctc.csv
+ - ctc_contratos.csv
+ - dependentes.csv
+ - dados_servidor.csv
+ - lotacoes.csv
+ - cargos.csv
+
+
+### Dados Sociais
+col A - cpf (apenas numeros, com 11 caracteres)
+col B - nome
+col C - data_nascimento (dd/mm/aaaa)
+col D - sexo (M, F ou O)
+col E - nome_pai
+col F - nome_mae
+col G - estado_civil
+col H - raca_cor
+col I - tipo_pne
+col J - grau_pne
+col K - data_pne
+col L - data_obito
+col M - naturalidade
+col N - nacionalidade
+col O - escolaridade
+col P - observacao
+col Q - rg
+col R - rg_orgao_emissor (SSP-CE)
+col S - rg_data_emissao
+col T - ppn
+col U - ppn_data_emissao
+col V - titulo_eleitor
+col W - titulo_eleitor_zona
+col X - titulo_eleitor_secao
+col Y - titulo_eleitor_data_emissao
+col Z - titulo_eleitor_localidade
+col AA - cnh
+col AB - cnh_categoria
+col AC - cnh_validade
+col AD - cnh_data_emissao
+col AE - cnh_data_permissao
+col AF - cnh_localidade
+col AG - cnh_observacao
+col AH - reservista
+col AI - reservista_data_emissao
+col AJ - certidao_nascimento
+col AK - certidao_nascimento_livro
+col AL - certidao_nascimento_pagina
+col AM - certidao_casamento
+col AN - certidao_casamento_livro
+col AO - certidao_casamento_pagina
+col AP - carteira_conselho_numero
+col AQ - carteira_conselho_nome_conselho
+col AR - carteira_conselho_data_emissao
+col AS - carteira_conselho_data_validade
+
+### telefones
+col A - cpf
+col B - numero
+col C - tipo
+col D - classificacao
+col E - observacao
+
+### enderecos
+col A - cpf
+col B - cep
+col C - tipo_logradouro
+col D - logradouro
+col E - numero
+col F - complemento
+col G - bairro
+col H - cidade
+col I - uf
+col J - classificacao
+col K - observacao
+
+### emails
+col A - cpf
+col B - email
+col C - classificacao
+
+### ctps
+col A - cpf
+col B - numero
+col C - serie
+col D - data_emissao
+col E - uf
+col F - ctps_id (usado para inserir contratos)
+
+### ctps_contratos
+col A - ctps_id
+col B - data_inicio
+col C - data_fim
+col D - cnpj
+
+### ctc
+col A - cpf
+col B - numero
+col C - data_emissao
+col D - emitente
+col E - cnpj
+col F - ctc_id (usado para inserir contratos)
+
+### ctc_contratos
+col A - ctc_id
+col B - sem_contribuicao
+col C - sem_contribuicao_motivo
+col D - data_inicio
+col E - data_fim
+col F - dias_descontar
+col G - dias_liquidos
+col H - iniciativa
+col I - regime
+col J - empregador
+col K - cargo
+col L - cargo_especial
+col M - cnpj
+
+### dependentes
