@@ -113,7 +113,7 @@ Todas as datas devem ser informadas no formato dd/mm/aaaa
 
 ### ctc_contratos
  - col A - ctc_id
- - col B - sem_contribuicao
+ - col B - sem_contribuicao (S/N)
  - col C - sem_contribuicao_motivo
  - col D - data_inicio
  - col E - data_fim
@@ -133,14 +133,14 @@ Todas as datas devem ser informadas no formato dd/mm/aaaa
  - col D - relacao
  - col E - data_inicio_dependencia
  - col F - data_fim_dependencia
- - col G - dependente_irrf
- - col H - dependente_previdenciario
+ - col G - dependente_irrf (S/N)
+ - col H - dependente_previdenciario (S/N)
  - col I - observacao
 
 ### dados_servidor
  - col A - cpf
  - col B - categoria
- - col C - cpf_instituidor
+ - col C - cpf_instituidor (quando for informado matricula de pensionista)
  - col D - matricula
  - col E - data_admissao
  - col F - lotacao_id
@@ -151,10 +151,10 @@ Todas as datas devem ser informadas no formato dd/mm/aaaa
  - col K - referencia
  - col L - portaria_ingresso_numero
  - col M - portaria_ingresso_data
- - col N - exposto_agentes_nocivos
+ - col N - exposto_agentes_nocivos (S/N)
  - col O - exposto_agentes_nocivos_data
- - col P - efetivo_magesterio
- - col Q - efetivo_magesterio_superior
+ - col P - efetivo_magesterio (S/N)
+ - col Q - efetivo_magesterio_superior (S/N)
  - col R - abono_permanencia_data
  - col S - desligamento_motivo
  - col T - desligamento_data
