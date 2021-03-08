@@ -7,6 +7,8 @@ Todos os arquivos devem ser informados
 
 > Para consultar o dicionario de dados, consulte o [arquivo](https://github.com/GrupoBRA/Import-Doc/blob/main/dicionario_dados.xls)
 
+> Campos marcados com * são obrigatórios
+
 ### Arquivos:
  - dados_sociais.csv
  - telefones.csv
@@ -23,13 +25,13 @@ Todos os arquivos devem ser informados
 
 
 ### Dados Sociais
- - col A - cpf (apenas numeros, com 11 caracteres)
- - col B - nome
- - col C - data_nascimento (dd/mm/aaaa)
- - col D - sexo (M, F ou O)
+ - col A - cpf* (apenas numeros, com 11 caracteres)
+ - col B - nome*
+ - col C - data_nascimento* (dd/mm/aaaa)
+ - col D - sexo* (M, F ou O)
  - col E - nome_pai
- - col F - nome_mae
- - col G - estado_civil
+ - col F - nome_mae*
+ - col G - estado_civil*
  - col H - raca_cor
  - col I - tipo_pne
  - col J - grau_pne
@@ -70,17 +72,17 @@ Todos os arquivos devem ser informados
  - col AS - carteira_conselho_data_validade
 
 ### telefones
- - col A - cpf
- - col B - numero
+ - col A - cpf*
+ - col B - numero*
  - col C - tipo
  - col D - classificacao
  - col E - observacao
 
 ### enderecos
- - col A - cpf
- - col B - cep
+ - col A - cpf*
+ - col B - cep*
  - col C - tipo_logradouro
- - col D - logradouro
+ - col D - logradouro*
  - col E - numero
  - col F - complemento
  - col G - bairro
@@ -90,40 +92,40 @@ Todos os arquivos devem ser informados
  - col K - observacao
 
 ### emails
- - col A - cpf
- - col B - email
+ - col A - cpf*
+ - col B - email*
  - col C - classificacao
 
 ### ctps
- - col A - cpf
- - col B - numero
- - col C - serie
+ - col A - cpf*
+ - col B - numero*
+ - col C - serie*
  - col D - data_emissao
  - col E - uf
- - col F - ctps_id (usado para inserir contratos)
+ - col F - ctps_id* (usado para inserir contratos)
 
 ### ctps_contratos
- - col A - ctps_id
- - col B - data_inicio
+ - col A - ctps_id*
+ - col B - data_inicio*
  - col C - data_fim
  - col D - cnpj
 
 ### ctc
- - col A - cpf
- - col B - numero
- - col C - data_emissao
- - col D - emitente
- - col E - cnpj
- - col F - ctc_id (usado para inserir contratos)
+ - col A - cpf*
+ - col B - numero*
+ - col C - data_emissao*
+ - col D - emitente*
+ - col E - cnpj*
+ - col F - ctc_id* (usado para inserir contratos)
 
 ### ctc_contratos
- - col A - ctc_id
+ - col A - ctc_id*
  - col B - sem_contribuicao (S/N)
  - col C - sem_contribuicao_motivo
- - col D - data_inicio
- - col E - data_fim
- - col F - dias_descontar
- - col G - dias_liquidos
+ - col D - data_inicio*
+ - col E - data_fim*
+ - col F - dias_descontar*
+ - col G - dias_liquidos*
  - col H - iniciativa
  - col I - regime
  - col J - empregador
@@ -132,25 +134,26 @@ Todos os arquivos devem ser informados
  - col M - cnpj
 
 ### dependentes
- - col A - cpf_titular
+ - col A - cpf_titular*
  - col B - cpf_dependentes
- - col C - cpf_tutor
- - col D - relacao
- - col E - data_inicio_dependencia
- - col F - data_fim_dependencia
- - col G - dependente_irrf (S/N)
- - col H - dependente_previdenciario (S/N)
- - col I - observacao
+ - col C - nome*
+ - col D - cpf_tutor
+ - col E - relacao*
+ - col F - data_inicio_dependencia
+ - col G - data_fim_dependencia
+ - col H - dependente_irrf (S/N)
+ - col I - dependente_previdenciario (S/N)
+ - col J - observacao
 
 ### dados_servidor
- - col A - cpf
- - col B - categoria
+ - col A - cpf*
+ - col B - categoria*
  - col C - cpf_instituidor (quando for informado matricula de pensionista)
- - col D - matricula
- - col E - data_admissao
- - col F - lotacao_id
- - col G - cargo_id
- - col H - data_ingresso
+ - col D - matricula*
+ - col E - data_admissao*
+ - col F - lotacao_id*
+ - col G - cargo_id*
+ - col H - data_ingresso*
  - col I - classe
  - col J - nivel
  - col K - referencia
@@ -167,9 +170,9 @@ Todos os arquivos devem ser informados
  - col V - portaria_desligamento_data
 
 ### lotacoes
- - col A - id
- - col B - nome
+ - col A - id*
+ - col B - nome*
 
 ### cargos
- - col A - id
- - col B - nome
+ - col A - id*
+ - col B - nome*
