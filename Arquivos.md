@@ -1,11 +1,11 @@
 ## Arquivos que serão utilizados para a importação dos dados
 Todos os arquivos devem ser informados
 
-Todas as datas devem ser informadas no formato dd/mm/aaaa
+> Todas as datas devem ser informadas no formato dd/mm/aaaa
 
-Campos do tipo boolean devem ser informado S ou N
+> Campos do tipo boolean devem ser informado S ou N
 
-Para consultar o dicionario de dados, consulte o [arquivo](https://github.com/GrupoBRA/Import-Doc/blob/main/dicionario_dados.xls)
+> Para consultar o dicionario de dados, consulte o [arquivo](https://github.com/GrupoBRA/Import-Doc/blob/main/dicionario_dados.xls)
 
 ### Arquivos:
  - dados_sociais.csv
