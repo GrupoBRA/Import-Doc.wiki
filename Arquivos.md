@@ -22,7 +22,7 @@
  - ctc.csv
  - ctc_contratos.csv
  - dependentes.csv
- - dados_servidor.csv
+ - dados_servidores.csv
  - lotacoes.csv
  - cargos.csv
 
