@@ -1,5 +1,8 @@
 ## Arquivos que serão utilizados para a importação dos dados
-Todos os arquivos devem ser informados
+
+> Todos os arquivos devem ser informados
+
+> A primeira linha do arquivo deve conter os nomes das colunas
 
 > Todas as datas devem ser informadas no formato dd/mm/aaaa
 
