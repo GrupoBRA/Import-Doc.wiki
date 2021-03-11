@@ -70,7 +70,7 @@
  - col AN - certidao_casamento_livro
  - col AO - certidao_casamento_pagina
  - col AP - carteira_conselho_numero
- - col AQ - carteira_conselho_nome_conselho
+ - col AQ - carteira_conselho_nome
  - col AR - carteira_conselho_data_emissao
  - col AS - carteira_conselho_data_validade
 
