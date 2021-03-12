@@ -151,7 +151,7 @@
 ### dados_servidor
  - col A - cpf*
  - col B - categoria*
- - col C - cpf_instituidor (quando for informado matricula de pensionista)
+ - col C - cpf_instituidor (quando categoria 3 deve ser informado)
  - col D - matricula*
  - col E - data_admissao*
  - col F - lotacao_id*
