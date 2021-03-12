@@ -164,8 +164,8 @@
  - col M - portaria_ingresso_data
  - col N - exposto_agentes_nocivos (S/N)
  - col O - exposto_agentes_nocivos_data
- - col P - efetivo_magesterio (S/N)
- - col Q - efetivo_magesterio_superior (S/N)
+ - col P - efetivo_magisterio (S/N)
+ - col Q - efetivo_magisterio_superior (S/N)
  - col R - abono_permanencia_data
  - col S - desligamento_motivo
  - col T - desligamento_data
