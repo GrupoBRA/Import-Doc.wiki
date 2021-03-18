@@ -33,8 +33,8 @@
  - col C - data_nascimento* (dd/mm/aaaa)
  - col D - sexo* (M, F ou O)
  - col E - nome_pai
- - col F - nome_mae*
- - col G - estado_civil*
+ - col F - nome_mae
+ - col G - estado_civil
  - col H - raca_cor
  - col I - tipo_pne
  - col J - grau_pne
