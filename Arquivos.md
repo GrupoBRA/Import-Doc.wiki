@@ -90,9 +90,9 @@
  - col D - logradouro*
  - col E - numero
  - col F - complemento
- - col G - bairro
- - col H - cidade
- - col I - uf
+ - col G - bairro*
+ - col H - cidade*
+ - col I - uf*
  - col J - classificacao
  - col K - observacao
 
