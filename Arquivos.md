@@ -50,8 +50,8 @@
  - col T - ppn
  - col U - ppn_data_emissao
  - col V - titulo_eleitor
- - col W - titulo_eleitor_zona
- - col X - titulo_eleitor_secao
+ - col W - titulo_eleitor_zona (*obrigatório quando informado titulo_eleitor)
+ - col X - titulo_eleitor_secao (*obrigatório quando informado titulo_eleitor)
  - col Y - titulo_eleitor_data_emissao
  - col Z - titulo_eleitor_localidade (informar código da cidade)
  - col AA - cnh
