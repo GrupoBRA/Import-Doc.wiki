@@ -77,7 +77,7 @@
 ### telefones
  - col A - cpf*
  - col B - numero*
- - col C - tipo*
+ - col C - tipo
  - col D - classificacao
  - col E - observacao
 
