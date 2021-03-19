@@ -76,8 +76,8 @@
 
 ### telefones
  - col A - cpf*
- - col B - DDI (assume 55 quando não informado)
- - col C - DDD
+ - col B - ddi (assume 55 quando não informado)
+ - col C - ddd
  - col D - numero*
  - col E - tipo
  - col F - classificacao
