@@ -76,10 +76,12 @@
 
 ### telefones
  - col A - cpf*
- - col B - numero*
- - col C - tipo
- - col D - classificacao
- - col E - observacao
+ - col B - DDI (assume 55 quando não informado)
+ - col C - DDD
+ - col D - numero*
+ - col E - tipo
+ - col F - classificacao
+ - col G - observacao
 
 ### enderecos
  - col A - cpf*
