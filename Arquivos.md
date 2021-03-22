@@ -131,8 +131,8 @@
  - col E - data_fim*
  - col F - dias_descontar*
  - col G - dias_liquidos*
- - col H - iniciativa
- - col I - regime
+ - col H - iniciativa*
+ - col I - regime*
  - col J - empregador
  - col K - cargo
  - col L - cargo_especial
