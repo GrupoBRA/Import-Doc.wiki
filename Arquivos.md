@@ -142,7 +142,7 @@
  - col A - cpf_titular*
  - col B - cpf_dependente
  - col C - nome*
- - col D - data_nascimento
+ - col D - data_nascimento*
  - col E - cpf_tutor
  - col F - relacao*
  - col G - data_inicio_dependencia
