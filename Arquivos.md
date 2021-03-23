@@ -143,13 +143,14 @@
  - col B - cpf_dependente
  - col C - nome*
  - col D - data_nascimento*
- - col E - cpf_tutor
- - col F - relacao*
- - col G - data_inicio_dependencia
- - col H - data_fim_dependencia
- - col I - dependente_irrf (S/N)
- - col J - dependente_previdenciario (S/N)
- - col K - observacao
+ - col E - sexo*
+ - col F - cpf_tutor
+ - col G - relacao*
+ - col H - data_inicio_dependencia
+ - col I - data_fim_dependencia
+ - col J - dependente_irrf (S/N)
+ - col K - dependente_previdenciario (S/N)
+ - col L - observacao
 
 ### dados_servidor
  - col A - cpf*
