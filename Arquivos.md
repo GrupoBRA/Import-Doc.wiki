@@ -140,7 +140,7 @@
 
 ### dependentes
  - col A - cpf_titular*
- - col B - cpf_dependentes
+ - col B - cpf_dependente
  - col C - nome*
  - col D - cpf_tutor
  - col E - relacao*
