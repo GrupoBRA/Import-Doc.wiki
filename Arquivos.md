@@ -165,13 +165,13 @@
  - col J - nivel
  - col K - referencia
  - col L - portaria_ingresso_numero
- - col M - portaria_ingresso_data
+ - col M - portaria_ingresso_data *(quando informado portaria_ingresso_numero)
  - col N - portaria_concessao_numero (quando categoria 2)
- - col O - portaria_concessao_data
+ - col O - portaria_concessao_data *(quando informado portaria_concessao_numero)
  - col P - beneficio_tipo (quando categoria 2 ou 3)
- - col Q - beneficio_regra
- - col R - beneficio_data_concessao
- - col S - beneficio_paridade_ativos
+ - col Q - beneficio_regra *(quando informado beneficio_tipo)
+ - col R - beneficio_data_concessao *(quando informado beneficio_tipo)
+ - col S - beneficio_paridade_ativos *(quando informado beneficio_tipo)
  - col T - beneficio_data_extincao
  - col U - beneficio_observacao
  - col V - exposto_agentes_nocivos (S/N)
@@ -182,7 +182,7 @@
  - col AA - desligamento_motivo
  - col AB - desligamento_data
  - col AC - portaria_desligamento_numero
- - col AD - portaria_desligamento_data
+ - col AD - portaria_desligamento_data *(quando informado portaria_desligamento_numero)
 
 ### lotacoes
  - col A - id*
