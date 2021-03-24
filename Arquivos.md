@@ -156,33 +156,33 @@
 ### dados_servidores
  - col A - cpf*
  - col B - categoria*
- - col D - matricula*
- - col E - data_admissao*
- - col G - lotacao_id*
- - col H - cargo_id*
- - col I - data_ingresso*
- - col J - classe
- - col K - nivel
- - col L - referencia
- - col M - portaria_ingresso_numero
- - col N - portaria_ingresso_data *(quando informado portaria_ingresso_numero)
- - col O - portaria_concessao_numero (quando categoria 2)
- - col P - portaria_concessao_data *(quando informado portaria_concessao_numero)
- - col Q - beneficio_tipo (quando categoria 2)
- - col R - beneficio_regra *(quando informado beneficio_tipo)
- - col S - beneficio_data_concessao *(quando informado beneficio_tipo)
- - col T - beneficio_paridade_ativos *(quando informado beneficio_tipo)
- - col U - beneficio_data_extincao
- - col V - beneficio_observacao
- - col W - exposto_agentes_nocivos (S/N)
- - col X - exposto_agentes_nocivos_data
- - col Y - efetivo_magisterio (S/N)
- - col Z - efetivo_magisterio_superior (S/N)
- - col AA - abono_permanencia_data
- - col AB - desligamento_motivo
- - col AC - desligamento_data
- - col AD - portaria_desligamento_numero
- - col AE - portaria_desligamento_data *(quando informado portaria_desligamento_numero)
+ - col C - matricula*
+ - col D - data_admissao*
+ - col E - lotacao_id*
+ - col F - cargo_id*
+ - col G - data_ingresso*
+ - col H - classe
+ - col I - nivel
+ - col J - referencia
+ - col K - portaria_ingresso_numero
+ - col L - portaria_ingresso_data *(quando informado portaria_ingresso_numero)
+ - col M - portaria_concessao_numero (quando categoria 2)
+ - col N - portaria_concessao_data *(quando informado portaria_concessao_numero)
+ - col O - beneficio_tipo (quando categoria 2)
+ - col P - beneficio_regra *(quando informado beneficio_tipo)
+ - col Q - beneficio_data_concessao *(quando informado beneficio_tipo)
+ - col R - beneficio_paridade_ativos *(quando informado beneficio_tipo)
+ - col S - beneficio_data_extincao
+ - col T - beneficio_observacao
+ - col U - exposto_agentes_nocivos (S/N)
+ - col V - exposto_agentes_nocivos_data
+ - col W - efetivo_magisterio (S/N)
+ - col X - efetivo_magisterio_superior (S/N)
+ - col Y - abono_permanencia_data
+ - col Z - desligamento_motivo
+ - col AA - desligamento_data
+ - col AB - portaria_desligamento_numero
+ - col AC - portaria_desligamento_data *(quando informado portaria_desligamento_numero)
 
 ### dados_servidores_pensionista
  - col A - cpf*
