@@ -23,6 +23,7 @@
  - ctc_contratos.csv
  - dependentes.csv
  - dados_servidores.csv
+ - dados_servidores_pensionista.csv
  - lotacoes.csv
  - cargos.csv
 
@@ -152,13 +153,11 @@
  - col K - dependente_previdenciario (S/N)
  - col L - observacao
 
-### dados_servidor
+### dados_servidores
  - col A - cpf*
  - col B - categoria*
- - col C - cpf_instituidor *(quando categoria 3 deve ser informado)
  - col D - matricula*
  - col E - data_admissao*
- - col F - data_concessao_pensionista *(quando categoria 3)
  - col G - lotacao_id*
  - col H - cargo_id*
  - col I - data_ingresso*
@@ -169,7 +168,7 @@
  - col N - portaria_ingresso_data *(quando informado portaria_ingresso_numero)
  - col O - portaria_concessao_numero (quando categoria 2)
  - col P - portaria_concessao_data *(quando informado portaria_concessao_numero)
- - col Q - beneficio_tipo (quando categoria 2 ou 3)
+ - col Q - beneficio_tipo (quando categoria 2)
  - col R - beneficio_regra *(quando informado beneficio_tipo)
  - col S - beneficio_data_concessao *(quando informado beneficio_tipo)
  - col T - beneficio_paridade_ativos *(quando informado beneficio_tipo)
@@ -184,6 +183,29 @@
  - col AC - desligamento_data
  - col AD - portaria_desligamento_numero
  - col AE - portaria_desligamento_data *(quando informado portaria_desligamento_numero)
+
+### dados_servidores_pensionista
+ - col A - cpf*
+ - col B - categoria*
+ - col C - cpf_instituidor*
+ - col D - matricula*
+ - col E - data_admissao*
+ - col F - data_concessao_pensionista*
+ - col G - lotacao_id*
+ - col H - cargo_id*
+ - col I - data_ingresso*
+ - col J - classe
+ - col K - nivel
+ - col L - referencia
+ - col M - portaria_concessao_numero
+ - col N - portaria_concessao_data *(quando informado portaria_concessao_numero)
+ - col O - beneficio_tipo
+ - col P - beneficio_regra *(quando informado beneficio_tipo)
+ - col Q - beneficio_data_concessao *(quando informado beneficio_tipo)
+ - col R - beneficio_paridade_ativos *(quando informado beneficio_tipo)
+ - col S - beneficio_data_extincao
+ - col T - beneficio_observacao
+ - col U - abono_permanencia_data
 
 ### lotacoes
  - col A - id*
