@@ -199,13 +199,16 @@
  - col L - referencia
  - col M - portaria_concessao_numero
  - col N - portaria_concessao_data *(quando informado portaria_concessao_numero)
- - col O - beneficio_tipo
- - col P - beneficio_regra *(quando informado beneficio_tipo)
- - col Q - beneficio_data_concessao *(quando informado beneficio_tipo)
- - col R - beneficio_paridade_ativos *(quando informado beneficio_tipo)
- - col S - beneficio_data_extincao
- - col T - beneficio_observacao
- - col U - abono_permanencia_data
+ - col O - beneficio_regra *(quando informado beneficio_tipo)
+ - col P - beneficio_data_concessao *(quando informado beneficio_regra)
+ - col Q - beneficio_paridade_ativos *(quando informado beneficio_regra)
+ - col R - beneficio_data_extincao
+ - col S - beneficio_observacao
+ - col T - exposto_agentes_nocivos (S/N)
+ - col U - exposto_agentes_nocivos_data
+ - col V - efetivo_magisterio (S/N)
+ - col W - efetivo_magisterio_superior (S/N)
+ - col X - abono_permanencia_data
 
 ### lotacoes
  - col A - id*
