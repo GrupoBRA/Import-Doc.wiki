@@ -166,15 +166,23 @@
  - col K - referencia
  - col L - portaria_ingresso_numero
  - col M - portaria_ingresso_data
- - col N - exposto_agentes_nocivos (S/N)
- - col O - exposto_agentes_nocivos_data
- - col P - efetivo_magisterio (S/N)
- - col Q - efetivo_magisterio_superior (S/N)
- - col R - abono_permanencia_data
- - col S - desligamento_motivo
- - col T - desligamento_data
- - col U - portaria_desligamento_numero
- - col V - portaria_desligamento_data
+ - col N - portaria_concessao_numero (quando categoria 2)
+ - col O - portaria_concessao_data
+ - col P - beneficio_tipo (quando categoria 2 ou 3)
+ - col Q - beneficio_regra
+ - col R - beneficio_data_concessao
+ - col S - beneficio_paridade_ativos
+ - col T - beneficio_data_extincao
+ - col U - beneficio_observacao
+ - col V - exposto_agentes_nocivos (S/N)
+ - col W - exposto_agentes_nocivos_data
+ - col X - efetivo_magisterio (S/N)
+ - col Y - efetivo_magisterio_superior (S/N)
+ - col Z - abono_permanencia_data
+ - col AA - desligamento_motivo
+ - col AB - desligamento_data
+ - col AC - portaria_desligamento_numero
+ - col AD - portaria_desligamento_data
 
 ### lotacoes
  - col A - id*
