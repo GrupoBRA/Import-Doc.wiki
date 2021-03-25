@@ -32,49 +32,49 @@
  - col A - cpf* (apenas numeros, com 11 caracteres)
  - col B - nome*
  - col C - nome_social
- - col C - data_nascimento* (dd/mm/aaaa)
- - col D - sexo* (M, F ou O)
- - col E - nome_pai
- - col F - nome_mae
- - col G - estado_civil
- - col H - raca_cor
- - col I - tipo_pne
- - col J - grau_pne
- - col K - data_pne
- - col L - data_obito
- - col M - naturalidade (informar código da cidade)
- - col N - nacionalidade (informar código do país)
- - col O - escolaridade
- - col P - observacao
- - col Q - rg
- - col R - rg_orgao_emissor (SSP-CE)
- - col S - rg_data_emissao
- - col T - ppn
- - col U - ppn_data_emissao
- - col V - titulo_eleitor
- - col W - titulo_eleitor_zona (*obrigatório quando informado titulo_eleitor)
- - col X - titulo_eleitor_secao (*obrigatório quando informado titulo_eleitor)
- - col Y - titulo_eleitor_data_emissao
- - col Z - titulo_eleitor_localidade (informar código da cidade)
- - col AA - cnh
- - col AB - cnh_categoria
- - col AC - cnh_validade
- - col AD - cnh_data_emissao
- - col AE - cnh_data_permissao
- - col AF - cnh_localidade (informar código da cidade)
- - col AG - cnh_observacao
- - col AH - reservista
- - col AI - reservista_data_emissao
- - col AJ - certidao_nascimento
- - col AK - certidao_nascimento_livro
- - col AL - certidao_nascimento_pagina
- - col AM - certidao_casamento
- - col AN - certidao_casamento_livro
- - col AO - certidao_casamento_pagina
- - col AP - carteira_conselho_numero
- - col AQ - carteira_conselho_nome
- - col AR - carteira_conselho_data_emissao
- - col AS - carteira_conselho_data_validade
+ - col D - data_nascimento* (dd/mm/aaaa)
+ - col E - sexo* (M, F ou O)
+ - col F - nome_pai
+ - col G - nome_mae
+ - col H - estado_civil
+ - col I - raca_cor
+ - col J - tipo_pne
+ - col K - grau_pne
+ - col L - data_pne
+ - col M - data_obito
+ - col N - naturalidade (informar código da cidade)
+ - col O - nacionalidade (informar código do país)
+ - col P - escolaridade
+ - col Q - observacao
+ - col R - rg
+ - col S - rg_orgao_emissor (SSP-CE)
+ - col T - rg_data_emissao
+ - col U - ppn
+ - col V - ppn_data_emissao
+ - col W - titulo_eleitor
+ - col X - titulo_eleitor_zona (*obrigatório quando informado titulo_eleitor)
+ - col Y - titulo_eleitor_secao (*obrigatório quando informado titulo_eleitor)
+ - col Z - titulo_eleitor_data_emissao
+ - col AA - titulo_eleitor_localidade (informar código da cidade)
+ - col AB - cnh
+ - col AC - cnh_categoria
+ - col AD - cnh_validade
+ - col AE - cnh_data_emissao
+ - col AF - cnh_data_permissao
+ - col AG - cnh_localidade (informar código da cidade)
+ - col AH - cnh_observacao
+ - col AI - reservista
+ - col AJ - reservista_data_emissao
+ - col AK - certidao_nascimento
+ - col AL - certidao_nascimento_livro
+ - col AM - certidao_nascimento_pagina
+ - col AN - certidao_casamento
+ - col AO - certidao_casamento_livro
+ - col AP - certidao_casamento_pagina
+ - col AQ - carteira_conselho_numero
+ - col AR - carteira_conselho_nome
+ - col AS - carteira_conselho_data_emissao
+ - col AT - carteira_conselho_data_validade
 
 ### telefones
  - col A - cpf*
