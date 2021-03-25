@@ -31,6 +31,7 @@
 ### Dados Sociais
  - col A - cpf* (apenas numeros, com 11 caracteres)
  - col B - nome*
+ - col C - nome_social
  - col C - data_nascimento* (dd/mm/aaaa)
  - col D - sexo* (M, F ou O)
  - col E - nome_pai
