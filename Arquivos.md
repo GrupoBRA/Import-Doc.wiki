@@ -47,34 +47,35 @@
  - col P - escolaridade
  - col Q - observacao
  - col R - rg
- - col S - rg_orgao_emissor (SSP-CE)
- - col T - rg_data_emissao
- - col U - ppn
- - col V - ppn_data_emissao
- - col W - titulo_eleitor
- - col X - titulo_eleitor_zona (*obrigatório quando informado titulo_eleitor)
- - col Y - titulo_eleitor_secao (*obrigatório quando informado titulo_eleitor)
- - col Z - titulo_eleitor_data_emissao
- - col AA - titulo_eleitor_localidade (informar código da cidade)
- - col AB - cnh
- - col AC - cnh_categoria
- - col AD - cnh_validade
- - col AE - cnh_data_emissao
- - col AF - cnh_data_permissao
- - col AG - cnh_localidade (informar código da cidade)
- - col AH - cnh_observacao
- - col AI - reservista
- - col AJ - reservista_data_emissao
- - col AK - certidao_nascimento
- - col AL - certidao_nascimento_livro
- - col AM - certidao_nascimento_pagina
- - col AN - certidao_casamento
- - col AO - certidao_casamento_livro
- - col AP - certidao_casamento_pagina
- - col AQ - carteira_conselho_numero
- - col AR - carteira_conselho_nome
- - col AS - carteira_conselho_data_emissao
- - col AT - carteira_conselho_data_validade
+ - col S - rg_orgao_emissor (SSP)
+ - col T - rg_uf (CE)
+ - col U - rg_data_emissao
+ - col V - ppn
+ - col W - ppn_data_emissao
+ - col X - titulo_eleitor
+ - col Y - titulo_eleitor_zona (*obrigatório quando informado titulo_eleitor)
+ - col Z - titulo_eleitor_secao (*obrigatório quando informado titulo_eleitor)
+ - col AA - titulo_eleitor_data_emissao
+ - col AB - titulo_eleitor_localidade (informar código da cidade)
+ - col AC - cnh
+ - col AD - cnh_categoria
+ - col AE - cnh_validade
+ - col AF - cnh_data_emissao
+ - col AG - cnh_data_permissao
+ - col AH - cnh_localidade (informar código da cidade)
+ - col AI - cnh_observacao
+ - col AJ - reservista
+ - col AK - reservista_data_emissao
+ - col AL - certidao_nascimento
+ - col AM - certidao_nascimento_livro
+ - col AN - certidao_nascimento_pagina
+ - col AO - certidao_casamento
+ - col AP - certidao_casamento_livro
+ - col AQ - certidao_casamento_pagina
+ - col AR - carteira_conselho_numero
+ - col AS - carteira_conselho_nome
+ - col AT - carteira_conselho_data_emissao
+ - col AU - carteira_conselho_data_validade
 
 ### telefones
  - col A - cpf*
