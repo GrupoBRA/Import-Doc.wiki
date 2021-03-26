@@ -108,8 +108,8 @@
  - col A - cpf*
  - col B - numero*
  - col C - serie*
- - col D - data_emissao
- - col E - uf
+ - col D - data_emissao*
+ - col E - uf*
  - col F - ctps_id* (usado para inserir contratos)
 
 ### ctps_contratos
