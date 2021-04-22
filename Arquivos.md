@@ -140,7 +140,7 @@
  - col I - regime*
  - col J - empregador
  - col K - cargo
- - col L - cargo_especial
+ - col L - cargo_especial (S/N)
  - col M - cnpj
 
 ### dependentes
