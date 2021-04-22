@@ -234,7 +234,7 @@
 ### ultima_remuneracao
  - col A - cpf*
  - col B - matricula*
- - col C - nome*
+ - col C - nome_evento*
  - col D - tipo* (C - Credito, D - Debito, I - Informativo)
  - col E - incorporavel* (S/N)
  - col F - valor* (float 1024,00)
