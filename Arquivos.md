@@ -26,6 +26,8 @@
  - dados_servidores_pensionista.csv
  - lotacoes.csv
  - cargos.csv
+ - historico_contribuicao.csv
+ - ultima_remuneracao.csv
 
 
 ### Dados Sociais
@@ -219,3 +221,21 @@
 ### cargos
  - col A - id*
  - col B - nome*
+
+### historico_contribuicao
+ - col A - cpf*
+ - col B - matricula*
+ - col C - mes* (inteiro 1 a 12)
+ - col D - ano* (inteiro 1950 ao ano atual)
+ - col E - base* (float 1024,00)
+ - col F - aliquota* (float 11,00)
+ - col G - valor* (float 1024,00)
+
+### ultima_remuneracao
+ - col A - cpf*
+ - col B - matricula*
+ - col C - nome*
+ - col D - tipo* (C - Credito, D - Debito, I - Informativo)
+ - col E - incorporavel* (S/N)
+ - col F - valor* (float 1024,00)
+ - col G - legal
