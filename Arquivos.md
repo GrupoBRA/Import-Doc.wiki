@@ -195,11 +195,9 @@
  - col D - data_concessao_pensao*
  - col E - portaria_concessao_numero
  - col F - portaria_concessao_data *(quando informado portaria_concessao_numero)
- - col G - beneficio_regra *(quando informado beneficio_tipo)
- - col H - beneficio_data_concessao *(quando informado beneficio_regra)
- - col I - beneficio_paridade_ativos *(quando informado beneficio_regra)
- - col J - beneficio_data_extincao
- - col K - beneficio_observacao
+ - col G - beneficio_data_concessao
+ - col H - beneficio_data_extincao
+ - col I - beneficio_observacao
 
 ### lotacoes
  - col A - id*
