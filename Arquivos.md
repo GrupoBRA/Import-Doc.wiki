@@ -192,14 +192,14 @@
  - col A - cpf*
  - col B - cpf_instituidor*
  - col C - matricula_pensionista
- - col E - data_concessao_pensionista*
- - col L - portaria_concessao_numero
- - col M - portaria_concessao_data *(quando informado portaria_concessao_numero)
- - col N - beneficio_regra *(quando informado beneficio_tipo)
- - col O - beneficio_data_concessao *(quando informado beneficio_regra)
- - col P - beneficio_paridade_ativos *(quando informado beneficio_regra)
- - col Q - beneficio_data_extincao
- - col R - beneficio_observacao
+ - col D - data_concessao_pensao*
+ - col E - portaria_concessao_numero
+ - col F - portaria_concessao_data *(quando informado portaria_concessao_numero)
+ - col G - beneficio_regra *(quando informado beneficio_tipo)
+ - col H - beneficio_data_concessao *(quando informado beneficio_regra)
+ - col I - beneficio_paridade_ativos *(quando informado beneficio_regra)
+ - col J - beneficio_data_extincao
+ - col K - beneficio_observacao
 
 ### lotacoes
  - col A - id*
