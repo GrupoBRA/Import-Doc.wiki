@@ -191,15 +191,8 @@
 ### dados_servidores_pensionista
  - col A - cpf*
  - col B - cpf_instituidor*
- - col C - matricula*
- - col D - data_admissao*
+ - col C - matricula_pensionista
  - col E - data_concessao_pensionista*
- - col F - lotacao_id*
- - col G - cargo_id*
- - col H - data_ingresso*
- - col I - classe
- - col J - nivel
- - col K - referencia
  - col L - portaria_concessao_numero
  - col M - portaria_concessao_data *(quando informado portaria_concessao_numero)
  - col N - beneficio_regra *(quando informado beneficio_tipo)
@@ -207,11 +200,6 @@
  - col P - beneficio_paridade_ativos *(quando informado beneficio_regra)
  - col Q - beneficio_data_extincao
  - col R - beneficio_observacao
- - col S - exposto_agentes_nocivos (S/N)
- - col T - exposto_agentes_nocivos_data
- - col U - efetivo_magisterio (S/N)
- - col V - efetivo_magisterio_superior (S/N)
- - col W - abono_permanencia_data
 
 ### lotacoes
  - col A - id*
