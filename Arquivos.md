@@ -195,8 +195,6 @@
  - col D - data_concessao_pensao*
  - col E - portaria_concessao_numero
  - col F - portaria_concessao_data *(quando informado portaria_concessao_numero)
- - col G - beneficio_data_extincao
- - col H - beneficio_observacao
 
 ### lotacoes
  - col A - id*
