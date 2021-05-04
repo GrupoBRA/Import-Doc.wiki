@@ -207,7 +207,7 @@
 ### historico_contribuicao
  - col A - cpf*
  - col B - matricula*
- - col C - mes* (inteiro 1 a 12)
+ - col C - mes* (inteiro 1 a 13)
  - col D - ano* (inteiro 1994 ao ano atual)
  - col E - base* (float 1024,00)
  - col F - aliquota* (float 11,00)
