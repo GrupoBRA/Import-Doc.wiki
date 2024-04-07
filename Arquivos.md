@@ -153,9 +153,10 @@
  - col G - relacao*
  - col H - data_inicio_dependencia
  - col I - data_fim_dependencia
- - col J - dependente_irrf (S/N)
- - col K - dependente_previdenciario (S/N)
- - col L - observacao
+ - col J - data_casamento_uniao
+ - col K - dependente_irrf (S/N)
+ - col L - dependente_previdenciario (S/N)
+ - col M - observacao
 
 ### dados_servidores
  - col A - cpf*
